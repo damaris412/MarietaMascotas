@@ -37,8 +37,8 @@ de Supabase: el inicio de sesión es NextAuth con Google y los datos de usuarios
   forma válida de evitar la pausa.
   - Módulo: HTTP "Make a request", método POST a `https://<proyecto>.supabase.co/rest/v1/rpc/ping`,
     con la cabecera `apikey` = clave pública (publishable) del proyecto.
-  - Frecuencia: ver el escenario en Make. Si falla, Make avisa por correo.
-  - Gasto: muy pocas operaciones de las 1.000 gratis por mes.
+  - Frecuencia: una vez por día, a las 09:00 (hora de Argentina). Si falla, Make avisa por correo.
+  - Gasto: unas 30 operaciones al mes de las 1.000 gratis (3%).
 
 ## Cambios hechos en la base fuera de las migraciones de Prisma
 
