@@ -176,6 +176,11 @@ directamente por chat.
   bloquear inventario por carritos abandonados.
 - Envío gratis configurable en `src/lib/shipping.ts`.
 
+## Infraestructura y mantenimiento
+
+Dónde vive cada parte (Vercel, Supabase, Make), cómo evitar que la base se pause y qué hacer si
+se pausa: ver [docs/INFRAESTRUCTURA-Y-MANTENIMIENTO.md](docs/INFRAESTRUCTURA-Y-MANTENIMIENTO.md).
+
 ## Contribuir
 
 Ver [CONTRIBUTING.md](CONTRIBUTING.md) para el flujo de ramas y convenciones al trabajar en equipo.
